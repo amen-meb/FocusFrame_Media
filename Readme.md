@@ -27,7 +27,7 @@ The goal of this project is to simulate a real-world client scenario by:
 ---
 
 ## 🚀 Live Demo
-
+https://focus-frame-media.vercel.app/
 
 ---
 
