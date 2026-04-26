@@ -81,19 +81,29 @@ h1, h2, h3, h4 {
 }
 
 /*    Hero Section */
-.hero { 
-    position: relative; 
-    height: 80vh; 
-    background: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShqnpnzRVirXQhmtV2TitUYNJbs4T0OBtAdQ&s'); 
+
+.hero {
+    background-image: 
+        linear-gradient(
+            to bottom, 
+            rgba(65, 60, 55, 0.6) 0%,   
+            rgba(235, 175, 45, 0.85) 100% 
+        ),
+        url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShqnpnzRVirXQhmtV2TitUYNJbs4T0OBtAdQ&s'); /* Replace with your image path */
+    
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     
-    display: flex; 
-    align-items: center; 
-    justify-content: center; 
-    text-align: center; 
-    color: #ffffff; 
+    min-height: 80vh; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+    
+    color: white; 
 }
 
 .hero-overlay { 
@@ -341,6 +351,7 @@ h1, h2, h3, h4 {
     padding: 120px 0;
     background: url('../gallery/buton_back.jpg') center/cover no-repeat;
     text-align: center;
+    
 }
 
 .cta-overlay { 
@@ -355,6 +366,14 @@ h1, h2, h3, h4 {
 .cta-content { 
     position: relative; 
     z-index: 1; 
+
+}
+
+.cta-content p { 
+    color: #fff; 
+    font-size: 1.2rem; 
+    margin-bottom: 30px; 
+    font-weight: 300; 
 }
 
 .script-font {
